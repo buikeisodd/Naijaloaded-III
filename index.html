@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+        /* Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        list-style-type: none;
+        text-decoration: none;
+      }
+
+      /* Header */
+      header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        max-width: 85vw;
+        box-shadow: 0 2px 4px rgb(0, 0, 0, 0.3);
+      }
+
+      .img-nav {
+        background: linear-gradient(to right, rgb(5, 185, 5), rgb(19, 93, 19));
+        width: 100%;
+      }
+
+      .nav-img {
+        max-width: 18vw;
+        padding: 10px;
+      }
+
+      .nav {
+        display: flex;
+        gap: 20px;
+        padding: 18px;
+      }
+
+      .nav-links {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: green;
+        font-weight: bolder;
+      }
+
+      .hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        max-width: 85vw;
+        padding: 20px;
+      }
+
+      .hero-display {
+        display: flex;
+        line-height: 1.6;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 8px;
+        gap: 18px;
+      }
+
+      .genre div > a {
+        color: green;
+      }
+
+      .genre select {
+        color: red;
+        border: 3px solid red;
+        max-width: 20%;
+        font-weight: bold;
+      }
+
+      .country div > a {
+        color: red;
+        font-weight: bold;
+      }
+      /* Main */
+
+      .posts-header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0 auto;
+        max-width: 80vw;
+      }
+
+      h3 {
+        margin: 5%;
+        background-color: red;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 10px;
+        line-height: 1.6;
+        font-weight: bolder;
+        font-size: x-large;
+        transform: skewX(-20deg);
+      }
+
+      .posts {
+        display: flex;
+        flex-direction: column;
+        margin: 0 auto;
+        max-width: 85vw;
+        background-color: rgb(237, 232, 232);
+      }
+
+      .main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 0 auto;
+        width: 80vw;
+        background-color: rgb(237, 232, 232);
+      }
+
+      .posts-list {
+        display: flex;
+        flex-direction: column;
+        width: 80vw;
+        max-width: 80vw;
+        margin: 0 18px;
+        padding: 20px;
+      }
+
+      .post-link {
+        display: flex;
+        gap: 50px;
+        align-items: center;
+        margin: 20px;
+      }
+
+      .post-link img {
+        max-width: 120px;
+      }
+
+      .pages {
+        border: 1px solid silver;
+        display: flex;
+        justify-content: space-between;
+        padding: 10px;
+        border-radius: 8px;
+        margin-bottom: 26px;
+      }
+
+      .pages p {
+        border: 1px solid silver;
+        padding: 20px;
+        border-radius: 10px;
+        margin: 6px;
+      }
+
+      label {
+        text-align: center;
+        color: red;
+        font-weight: bold;
+      }
+
+      .search {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 26px;
+        align-items: center;
+      }
+
+      .search input {
+        padding: 8px;
+        width: 20vw;
+        border-radius: 8px;
+        border: 1px solid silver;
+      }
+
+      .search button {
+        background-color: rgb(237, 232, 232);
+        border: none;
+        margin-left: 6px;
+      }
+
+      /* Footer */
+      footer {
+        display: flex;
+        flex-direction: column;
+        margin: auto;
+        max-width: 85vw;
+        padding: 10px;
+        background-color: black;
+        color: white;
+      }
+
+      .footer-img {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+        max-width: 80vw;
+      }
+
+      .footer-info {
+        display: flex;
+        align-items: flex-start;
+        max-width: 80vw;
+        justify-content: space-between;
+        margin: 0 200px;
+      }
+
+      .footer-info h4 {
+        color: green;
+      }
+
+      .footer-info li {
+        padding: 8px 0;
+      }
+
+      .footer-info a {
+        text-decoration: none;
+        color: white;
+        margin: 6px 0;
+      }
+
+      .footer-end {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 8px 0;
+      }
+
+      .footer-end p > a {
+        color: white;
+        padding: 8px;
+        line-height: 1.8;
+        text-decoration: underline;
+      }
+
+      .copy {
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header and Navigation -->
+    <header>
+      <div class="img-nav">
+        <img class="nav-img" src="./assets/imgs/naijaloaded-logo.png" alt="" />
+      </div>
+      <nav>
+        <ul class="nav">
+          <li>
+            <a class="nav-links" href="">
+              <i class="fa-solid fa-house"></i>Home</a
+            >
+          </li>
+          <li>
+            <a class="nav-links" href="">
+              <i class="fa-solid fa-music"></i>
+              Music</a
+            >
+          </li>
+          <li>
+            <a class="nav-links" href="">
+              <i class="fa-solid fa-compact-disc"></i>
+              Album
+            </a>
+          </li>
+          <li>
+            <a class="nav-links" href="">
+              <i class="fa-solid fa-list"></i>
+              Mixtape</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <!-- Genre and Advertisement -->
+    <section class="hero">
+      <div class="genre hero-display">
+        <div><a href="#">HIP HOP</a></div>
+        <p>|</p>
+        <div><a href="#">GOSPEL</a></div>
+        <p>|</p>
+        <select name="" id="">
+          <option value="">MORE</option>
+          <option value="">CONTACT US</option>
+          <option value="">ADVERTISEMENT</option>
+        </select>
+      </div>
+      <div class="country hero-display">
+        <div><a href="">NAIJA SONGS</a></div>
+        <p>|</p>
+        <div><a href="">GH SONGS</a></div>
+        <p>|</p>
+        <div><a href="">ZA SONGS</a></div>
+      </div>
+      <div class="advert">
+        <img src="./assets/imgs/Jamscity-Ad.png" alt="" />
+      </div>
+    </section>
+    <!-- Main Content -->
+    <main>
+      <!-- Latest Posts Title -->
+      <section class="posts-header">
+        <h3>LATEST POSTS</h3>
+      </section>
+      <!-- Latest Posts List, Pagination, and Search -->
+      <section class="posts">
+        <div class="main">
+          <ul class="posts-list">
+            <li>
+              <a class="post-link" href="./jogodo.html" target="_blank">
+                <img src="./assets/imgs/Jogodo.jpg" alt="" />
+                <p>Wizkid ft Asake – Jogodo</p>
+              </a>
+            </li>
+            <hr />
+            <li>
+              <a class="post-link" href="">
+                <img src="./assets/imgs/Meticulous.jpg" alt="" />
+                <p>Chella ft Young Clique – Meticulous</p>
+              </a>
+            </li>
+            <hr />
+            <li>
+              <a class="post-link" href="">
+                <img src="./assets/imgs/Backa-Butty.jpg" alt="" />
+                <p>Titai ft Joeboy – Backa Butty</p>
+              </a>
+            </li>
+            <hr />
+            <li>
+              <a class="post-link" href="">
+                <img src="./assets/imgs/Ego-Na-Nwanyi-Speed-Up.jpg" alt="" />
+                <p>Professor Onye Egwu – Ego Na Nwanyi</p>
+              </a>
+            </li>
+            <hr />
+            <li>
+              <a class="post-link" href="">
+                <img src="./assets/imgs/Someone-Like-You.jpg" alt="" />
+                <p>Afrospin – Someone Like You</p>
+              </a>
+            </li>
+          </ul>
+          <div class="pages">
+            <p>1</p>
+            <p>2</p>
+            <p>3</p>
+            <p>4</p>
+            <p>...</p>
+            <p>32</p>
+            <p>Next >></p>
+          </div>
+          <form action="">
+            <label> <p>Looking for something? Search below:</p> </label>
+            <div class="search">
+              <input type="text" placeholder="Search Naijaloaded" />
+              <button type="submit">GO</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <!-- Site Footer -->
+    <footer>
+      <div class="footer-img">
+        <img class="nav-img" src="./assets/imgs/naijaloaded-logo.png" alt="" />
+      </div>
+      <div class="footer-info">
+        <div class="hot-cat">
+          <h4>Hot Categories</h4>
+          <ul>
+            <li>
+              <a href=""> DJ Mixtapes </a>
+            </li>
+            <li>
+              <a href=""> Hip Hop </a>
+            </li>
+            <li>
+              <a href=""> Gospel </a>
+            </li>
+            <li>
+              <a href=""> Highlife </a>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <h4>Information</h4>
+          <ul>
+            <li>
+              <a href=""> About Us </a>
+            </li>
+            <li>
+              <a href=""> Advertisement </a>
+            </li>
+            <li>
+              <a href=""> Promote Music </a>
+            </li>
+            <li>
+              <a href=""> Contact Us </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-end">
+        <p><a href="">Sitemap</a>|<a href="">Privacy Policy</a></p>
+        <p class="copy">Copyright &copy; 2015 - 2026 | Naijaloaded</p>
+      </div>
+    </footer>
+  </body>
+</html>
